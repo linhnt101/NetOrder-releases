@@ -1,5 +1,69 @@
-# NetOrder
+<p align="center"><img src="images/icon.png" width="112" alt="Biểu tượng NetOrder"></p>
 
-Đổi thứ tự ưu tiên mạng của máy Mac ngay trên thanh menu. Cần macOS 13 trở lên.
+<h1 align="center">NetOrder</h1>
 
-Tải file DMG mới nhất ở mục [Releases](https://github.com/linhnt101/NetOrder-releases/releases/latest).
+<p align="center">Đổi thứ tự ưu tiên mạng của máy Mac ngay trên thanh menu.</p>
+
+<p align="center"><a href="https://github.com/linhnt101/NetOrder-releases/releases/latest"><b>Tải bản mới nhất</b></a> · <a href="#english">English</a></p>
+
+<p align="center">
+  <img src="images/bang.png" width="340" alt="Bảng NetOrder hiện Wi-Fi đang dùng và Ethernet dự phòng">
+  &nbsp;
+  <img src="images/chua-ket-noi.png" width="340" alt="Bảng NetOrder khi mở mục Chưa kết nối">
+</p>
+
+Khi máy có nhiều mạng cùng kết nối, macOS dùng mạng đứng cao nhất trong danh sách thứ tự dịch vụ. Bình thường bạn phải vào Cài đặt hệ thống để đổi danh sách đó. Với NetOrder, bạn bấm biểu tượng trên thanh menu rồi kéo thả.
+
+## Tính năng
+
+- Kéo thả để đổi thứ tự, hoặc bấm **Lên đầu** để đưa một mạng lên số 1.
+- Hiện mạng đang dùng, mạng dự phòng và mạng có tín hiệu nhưng chưa có địa chỉ IP.
+- Mạng chưa kết nối được thu gọn vào một mục riêng.
+- Hoàn tác bằng nút **Hoàn tác** hoặc ⌘Z.
+- Tự chạy khi bật máy. Có thể tắt trong menu bánh răng.
+- Tự báo khi có bản mới và cập nhật bằng một nút bấm.
+- Giao diện tiếng Việt, tiếng Anh và tiếng Hàn.
+
+## Cài đặt
+
+Cần macOS 13 trở lên, máy chip Apple hoặc Intel.
+
+1. Tải file `.dmg` ở trang [bản mới nhất](https://github.com/linhnt101/NetOrder-releases/releases/latest).
+2. Mở file, kéo **NetOrder** vào **Applications**.
+3. Mở NetOrder từ thư mục Applications. Ứng dụng nằm trên thanh menu, không hiện ở Dock.
+
+Ứng dụng chưa được Apple xác thực nên macOS có thể chặn ở lần mở đầu. Khi đó, vào **Cài đặt hệ thống → Quyền riêng tư & Bảo mật** và chọn **Vẫn mở**.
+
+## Cập nhật
+
+NetOrder kiểm tra bản mới khi mở và mỗi ngày một lần. Khi có bản mới, bảng hiện nút **Cập nhật**. Muốn kiểm tra ngay, bấm bánh răng rồi chọn **Kiểm tra cập nhật…**
+
+Mỗi bản cập nhật đều được ký. NetOrder từ chối cài nếu chữ ký hoặc nội dung file không khớp. Từ v1.2.2 trở về trước chưa có tính năng này, nên cần cài bản mới bằng tay một lần.
+
+## Câu hỏi thường gặp
+
+**Vì sao mạng đứng số 1 mà máy vẫn dùng mạng khác?**
+macOS bỏ qua mạng chưa kết nối. Máy sẽ chuyển sang mạng đó khi nó có kết nối.
+
+**Báo "Không đổi được" thì làm sao?**
+Tài khoản có thể không có quyền quản trị. Hãy thử lại bằng tài khoản quản trị.
+
+**NetOrder có gửi dữ liệu đi đâu không?**
+Ứng dụng chỉ kết nối đến GitHub để kiểm tra và tải bản mới. Thông tin mạng của bạn không được gửi đi.
+
+**Gỡ ứng dụng thế nào?**
+Bấm bánh răng, bỏ chọn **Tự mở khi bật máy**, chọn **Thoát NetOrder**, rồi kéo ứng dụng vào Thùng rác. Thứ tự mạng đã đặt vẫn được giữ.
+
+---
+
+## English
+
+NetOrder lets you change your Mac's network service order from the menu bar. When several networks are connected, macOS uses the one highest in the list; drag a network, or click **Move to top**, to change which one that is.
+
+Requires macOS 13 or later, on Apple silicon or Intel.
+
+1. Download the `.dmg` from the [latest release](https://github.com/linhnt101/NetOrder-releases/releases/latest).
+2. Drag **NetOrder** to **Applications** and open it from there. It appears in the menu bar, not the Dock.
+3. The app isn't notarized by Apple. If macOS blocks it, go to **System Settings → Privacy & Security** and choose **Open Anyway**.
+
+Changing the order may need an administrator account. NetOrder only connects to GitHub, to check for and download signed updates. The app is available in Vietnamese, English and Korean.
