@@ -7,9 +7,9 @@
 <p align="center"><a href="https://github.com/linhnt101/NetOrder-releases/releases/latest"><b>Tải bản mới nhất</b></a> · <a href="#english">English</a></p>
 
 <p align="center">
-  <img src="images/bang.png" width="340" alt="Bảng NetOrder hiện Wi-Fi đang dùng và Ethernet dự phòng">
+  <img src="images/bang.png" width="47%" alt="Bảng NetOrder hiện Wi-Fi đang dùng và Ethernet dự phòng">
   &nbsp;
-  <img src="images/chua-ket-noi.png" width="340" alt="Bảng NetOrder khi mở mục Chưa kết nối">
+  <img src="images/chua-ket-noi.png" width="47%" alt="Bảng NetOrder khi mở mục Chưa kết nối">
 </p>
 
 Khi máy có nhiều mạng cùng kết nối, macOS dùng mạng đứng cao nhất trong danh sách thứ tự dịch vụ. Bình thường bạn phải vào Cài đặt hệ thống để đổi danh sách đó. Với NetOrder, bạn bấm biểu tượng trên thanh menu rồi kéo thả.
