@@ -9,20 +9,20 @@
 <p align="center">
   <img src="images/bang.png" width="47%" alt="Bảng NetOrder hiện Wi-Fi đang dùng và Ethernet dự phòng">
   &nbsp;
-  <img src="images/chua-ket-noi.png" width="47%" alt="Bảng NetOrder khi mở mục Chưa kết nối">
+  <img src="images/mang-khac.png" width="47%" alt="Đang kéo Ethernet xuống mục Mạng khác">
 </p>
 
 Khi máy có nhiều mạng cùng kết nối, macOS dùng mạng đứng cao nhất trong danh sách thứ tự dịch vụ. Bình thường bạn phải vào Cài đặt hệ thống để đổi danh sách đó. Với NetOrder, bạn bấm biểu tượng trên thanh menu rồi kéo thả.
 
 ## Tính năng
 
-- Kéo thả để đổi thứ tự, hoặc bấm **Lên đầu** để đưa một mạng lên số 1.
+- Kéo thả để đổi thứ tự, hoặc bấm **Lên đầu** để đưa một mạng lên số 1. Nút này có thể ẩn trong menu bánh răng.
+- Chia mạng thành nhóm ưu tiên và **Mạng khác**. Kéo mạng ít dùng xuống Mạng khác để thu gọn và luôn xếp sau nhóm ưu tiên.
 - Hiện mạng đang dùng, mạng dự phòng và địa chỉ IP của từng mạng. Bấm vào địa chỉ để sao chép.
 - Báo mạng có tín hiệu nhưng chưa có địa chỉ IP, hoặc có IP nhưng không vào được Internet.
-- Chuyển sang mạng tiếp theo vào được Internet bằng phím tắt **⌃⌥⌘N**, dùng được trong mọi ứng dụng. Có thể đổi hoặc tắt trong menu bánh răng.
+- Chuyển sang mạng ưu tiên tiếp theo vào được Internet bằng phím tắt **⌃⌥⌘N**, dùng được trong mọi ứng dụng. Có thể đổi hoặc tắt trong menu bánh răng.
 - Đo tốc độ tải xuống, tải lên và độ trễ của mạng đang dùng. Mỗi lần đo có thể tốn hơn 100 MB.
 - Bật hoặc tắt từng mạng bằng công tắc ở cuối hàng.
-- Mạng chưa kết nối được thu gọn vào một mục riêng.
 - Hoàn tác bằng nút **Hoàn tác** hoặc ⌘Z.
 - Tự chạy khi bật máy. Có thể tắt trong menu bánh răng.
 - Tự báo khi có bản mới và cập nhật bằng một nút bấm.
@@ -49,6 +49,8 @@ Cần macOS 13 trở lên, máy chip Apple hoặc Intel.
 
 NetOrder kiểm tra bản mới khi mở và mỗi ngày một lần. Khi có bản mới, bảng hiện nút **Cập nhật**. Muốn kiểm tra ngay, bấm bánh răng rồi chọn **Kiểm tra cập nhật…**
 
+Từ v1.9, một số bản quan trọng có thể được đánh dấu bắt buộc. Khi đó NetOrder tự cài và mở lại lúc bảng đang đóng, không chờ bạn bấm.
+
 Mỗi bản cập nhật đều được ký. NetOrder từ chối cài nếu chữ ký hoặc nội dung file không khớp. Từ v1.2.2 trở về trước chưa có tính năng này, nên cần cài bản mới bằng tay một lần.
 
 ## Câu hỏi thường gặp
@@ -73,7 +75,7 @@ Bấm bánh răng, bỏ chọn **Tự mở khi bật máy**, chọn **Thoát Net
 
 ## English
 
-NetOrder lets you change your Mac's network service order from the menu bar. When several networks are connected, macOS uses the one highest in the list; drag a network, or click **Move to top**, to change which one that is. It also shows each network's IP address, warns when a network has no internet, switches to the next working network with **⌃⌥⌘N**, tests your connection speed, and turns individual networks on or off. It comes with two animated Christmas themes and a plain Classic theme.
+NetOrder lets you change your Mac's network service order from the menu bar. When several networks are connected, macOS uses the one highest in the list; drag a network, or click **Move to top**, to change which one that is. Drag networks you rarely use into **Other networks** to keep them below your priority ones. It also shows each network's IP address, warns when a network has no internet, switches to the next working priority network with **⌃⌥⌘N**, tests your connection speed, and turns individual networks on or off. It comes with two animated Christmas themes and a plain Classic theme.
 
 Requires macOS 13 or later, on Apple silicon or Intel.
 
@@ -81,4 +83,4 @@ Requires macOS 13 or later, on Apple silicon or Intel.
 2. Drag **NetOrder** to **Applications** and open it from there. It appears in the menu bar, not the Dock.
 3. The app isn't notarized by Apple. If macOS blocks it, go to **System Settings → Privacy & Security** and choose **Open Anyway**.
 
-Changing the order may need an administrator account. NetOrder only connects to GitHub, to check for and download signed updates, and to `captive.apple.com`, to check whether a network has internet access. Speed tests use Apple's servers through the built-in `networkQuality` tool, only when you start one, and can use more than 100 MB. The app is available in Vietnamese and English.
+Changing the order may need an administrator account. NetOrder only connects to GitHub, to check for and download signed updates, and to `captive.apple.com`, to check whether a network has internet access. Speed tests use Apple's servers through the built-in `networkQuality` tool, only when you start one, and can use more than 100 MB. Updates marked as required install on their own while the panel is closed. The app is available in Vietnamese and English.
