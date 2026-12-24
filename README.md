@@ -20,11 +20,20 @@ Khi máy có nhiều mạng cùng kết nối, macOS dùng mạng đứng cao nh
 - Hiện mạng đang dùng, mạng dự phòng và địa chỉ IP của từng mạng. Bấm vào địa chỉ để sao chép.
 - Báo mạng có tín hiệu nhưng chưa có địa chỉ IP, hoặc có IP nhưng không vào được Internet.
 - Chuyển sang mạng tiếp theo vào được Internet bằng phím tắt **⌃⌥⌘N**, dùng được trong mọi ứng dụng. Có thể đổi hoặc tắt trong menu bánh răng.
+- Đo tốc độ tải xuống, tải lên và độ trễ của mạng đang dùng. Mỗi lần đo có thể tốn hơn 100 MB.
+- Bật hoặc tắt từng mạng bằng công tắc ở cuối hàng.
 - Mạng chưa kết nối được thu gọn vào một mục riêng.
 - Hoàn tác bằng nút **Hoàn tác** hoặc ⌘Z.
 - Tự chạy khi bật máy. Có thể tắt trong menu bánh răng.
 - Tự báo khi có bản mới và cập nhật bằng một nút bấm.
 - Giao diện tiếng Việt, tiếng Anh và tiếng Hàn.
+- Hai theme Giáng sinh, chọn trong menu bánh răng → **Giao diện**.
+
+<p align="center">
+  <img src="images/theme-rung-thong.png" width="47%" alt="Theme Rừng thông đêm tuyết">
+  &nbsp;
+  <img src="images/theme-ao-len.png" width="47%" alt="Theme Áo len đỏ">
+</p>
 
 ## Cài đặt
 
@@ -51,10 +60,11 @@ macOS bỏ qua mạng chưa kết nối. Máy sẽ chuyển sang mạng đó khi
 Tài khoản có thể không có quyền quản trị. Hãy thử lại bằng tài khoản quản trị.
 
 **NetOrder có gửi dữ liệu đi đâu không?**
-Ứng dụng chỉ kết nối đến hai nơi, và không gửi thông tin mạng của bạn đi:
+Ứng dụng không gửi danh sách hay thứ tự mạng của bạn đi đâu. Nó chỉ kết nối đến:
 
 - GitHub, để kiểm tra và tải bản mới.
 - `captive.apple.com` của Apple, để xem mạng có vào được Internet không. Việc này chỉ diễn ra khi bạn mở bảng hoặc bấm phím tắt.
+- Máy chủ đo tốc độ của Apple, chỉ khi bạn bấm **Đo tốc độ**. NetOrder dùng công cụ `networkQuality` có sẵn trong macOS.
 
 **Gỡ ứng dụng thế nào?**
 Bấm bánh răng, bỏ chọn **Tự mở khi bật máy**, chọn **Thoát NetOrder**, rồi kéo ứng dụng vào Thùng rác. Thứ tự mạng đã đặt vẫn được giữ.
@@ -63,7 +73,7 @@ Bấm bánh răng, bỏ chọn **Tự mở khi bật máy**, chọn **Thoát Net
 
 ## English
 
-NetOrder lets you change your Mac's network service order from the menu bar. When several networks are connected, macOS uses the one highest in the list; drag a network, or click **Move to top**, to change which one that is. It also shows each network's IP address, warns when a network has no internet, and switches to the next working network with **⌃⌥⌘N**.
+NetOrder lets you change your Mac's network service order from the menu bar. When several networks are connected, macOS uses the one highest in the list; drag a network, or click **Move to top**, to change which one that is. It also shows each network's IP address, warns when a network has no internet, switches to the next working network with **⌃⌥⌘N**, tests your connection speed, and turns individual networks on or off. Two Christmas themes are included.
 
 Requires macOS 13 or later, on Apple silicon or Intel.
 
@@ -71,4 +81,4 @@ Requires macOS 13 or later, on Apple silicon or Intel.
 2. Drag **NetOrder** to **Applications** and open it from there. It appears in the menu bar, not the Dock.
 3. The app isn't notarized by Apple. If macOS blocks it, go to **System Settings → Privacy & Security** and choose **Open Anyway**.
 
-Changing the order may need an administrator account. NetOrder only connects to GitHub, to check for and download signed updates, and to `captive.apple.com`, to check whether a network has internet access. The app is available in Vietnamese, English and Korean.
+Changing the order may need an administrator account. NetOrder only connects to GitHub, to check for and download signed updates, and to `captive.apple.com`, to check whether a network has internet access. Speed tests use Apple's servers through the built-in `networkQuality` tool, only when you start one, and can use more than 100 MB. The app is available in Vietnamese, English and Korean.
