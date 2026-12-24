@@ -17,7 +17,9 @@ Khi máy có nhiều mạng cùng kết nối, macOS dùng mạng đứng cao nh
 ## Tính năng
 
 - Kéo thả để đổi thứ tự, hoặc bấm **Lên đầu** để đưa một mạng lên số 1.
-- Hiện mạng đang dùng, mạng dự phòng và mạng có tín hiệu nhưng chưa có địa chỉ IP.
+- Hiện mạng đang dùng, mạng dự phòng và địa chỉ IP của từng mạng. Bấm vào địa chỉ để sao chép.
+- Báo mạng có tín hiệu nhưng chưa có địa chỉ IP, hoặc có IP nhưng không vào được Internet.
+- Chuyển sang mạng tiếp theo vào được Internet bằng phím tắt **⌃⌥⌘N**, dùng được trong mọi ứng dụng. Có thể đổi hoặc tắt trong menu bánh răng.
 - Mạng chưa kết nối được thu gọn vào một mục riêng.
 - Hoàn tác bằng nút **Hoàn tác** hoặc ⌘Z.
 - Tự chạy khi bật máy. Có thể tắt trong menu bánh răng.
@@ -49,7 +51,10 @@ macOS bỏ qua mạng chưa kết nối. Máy sẽ chuyển sang mạng đó khi
 Tài khoản có thể không có quyền quản trị. Hãy thử lại bằng tài khoản quản trị.
 
 **NetOrder có gửi dữ liệu đi đâu không?**
-Ứng dụng chỉ kết nối đến GitHub để kiểm tra và tải bản mới. Thông tin mạng của bạn không được gửi đi.
+Ứng dụng chỉ kết nối đến hai nơi, và không gửi thông tin mạng của bạn đi:
+
+- GitHub, để kiểm tra và tải bản mới.
+- `captive.apple.com` của Apple, để xem mạng có vào được Internet không. Việc này chỉ diễn ra khi bạn mở bảng hoặc bấm phím tắt.
 
 **Gỡ ứng dụng thế nào?**
 Bấm bánh răng, bỏ chọn **Tự mở khi bật máy**, chọn **Thoát NetOrder**, rồi kéo ứng dụng vào Thùng rác. Thứ tự mạng đã đặt vẫn được giữ.
@@ -58,7 +63,7 @@ Bấm bánh răng, bỏ chọn **Tự mở khi bật máy**, chọn **Thoát Net
 
 ## English
 
-NetOrder lets you change your Mac's network service order from the menu bar. When several networks are connected, macOS uses the one highest in the list; drag a network, or click **Move to top**, to change which one that is.
+NetOrder lets you change your Mac's network service order from the menu bar. When several networks are connected, macOS uses the one highest in the list; drag a network, or click **Move to top**, to change which one that is. It also shows each network's IP address, warns when a network has no internet, and switches to the next working network with **⌃⌥⌘N**.
 
 Requires macOS 13 or later, on Apple silicon or Intel.
 
@@ -66,4 +71,4 @@ Requires macOS 13 or later, on Apple silicon or Intel.
 2. Drag **NetOrder** to **Applications** and open it from there. It appears in the menu bar, not the Dock.
 3. The app isn't notarized by Apple. If macOS blocks it, go to **System Settings → Privacy & Security** and choose **Open Anyway**.
 
-Changing the order may need an administrator account. NetOrder only connects to GitHub, to check for and download signed updates. The app is available in Vietnamese, English and Korean.
+Changing the order may need an administrator account. NetOrder only connects to GitHub, to check for and download signed updates, and to `captive.apple.com`, to check whether a network has internet access. The app is available in Vietnamese, English and Korean.
