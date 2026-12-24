@@ -26,8 +26,8 @@ Khi máy có nhiều mạng cùng kết nối, macOS dùng mạng đứng cao nh
 - Hoàn tác bằng nút **Hoàn tác** hoặc ⌘Z.
 - Tự chạy khi bật máy. Có thể tắt trong menu bánh răng.
 - Tự báo khi có bản mới và cập nhật bằng một nút bấm.
-- Giao diện tiếng Việt, tiếng Anh và tiếng Hàn.
-- Hai theme Giáng sinh, chọn trong menu bánh răng → **Giao diện**.
+- Giao diện tiếng Việt và tiếng Anh.
+- Hai theme Giáng sinh có tuyết rơi và ông già Noel bay qua: **Rừng thông đêm tuyết** (mặc định) và **Áo len đỏ**. Muốn giao diện đơn giản, vào menu bánh răng → **Giao diện** → **Cổ điển**.
 
 <p align="center">
   <img src="images/theme-rung-thong.png" width="47%" alt="Theme Rừng thông đêm tuyết">
@@ -73,7 +73,7 @@ Bấm bánh răng, bỏ chọn **Tự mở khi bật máy**, chọn **Thoát Net
 
 ## English
 
-NetOrder lets you change your Mac's network service order from the menu bar. When several networks are connected, macOS uses the one highest in the list; drag a network, or click **Move to top**, to change which one that is. It also shows each network's IP address, warns when a network has no internet, switches to the next working network with **⌃⌥⌘N**, tests your connection speed, and turns individual networks on or off. Two Christmas themes are included.
+NetOrder lets you change your Mac's network service order from the menu bar. When several networks are connected, macOS uses the one highest in the list; drag a network, or click **Move to top**, to change which one that is. It also shows each network's IP address, warns when a network has no internet, switches to the next working network with **⌃⌥⌘N**, tests your connection speed, and turns individual networks on or off. It comes with two animated Christmas themes and a plain Classic theme.
 
 Requires macOS 13 or later, on Apple silicon or Intel.
 
@@ -81,4 +81,4 @@ Requires macOS 13 or later, on Apple silicon or Intel.
 2. Drag **NetOrder** to **Applications** and open it from there. It appears in the menu bar, not the Dock.
 3. The app isn't notarized by Apple. If macOS blocks it, go to **System Settings → Privacy & Security** and choose **Open Anyway**.
 
-Changing the order may need an administrator account. NetOrder only connects to GitHub, to check for and download signed updates, and to `captive.apple.com`, to check whether a network has internet access. Speed tests use Apple's servers through the built-in `networkQuality` tool, only when you start one, and can use more than 100 MB. The app is available in Vietnamese, English and Korean.
+Changing the order may need an administrator account. NetOrder only connects to GitHub, to check for and download signed updates, and to `captive.apple.com`, to check whether a network has internet access. Speed tests use Apple's servers through the built-in `networkQuality` tool, only when you start one, and can use more than 100 MB. The app is available in Vietnamese and English.
