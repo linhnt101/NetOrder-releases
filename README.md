@@ -7,9 +7,10 @@
 <p align="center"><a href="https://github.com/linhnt101/NetOrder-releases/releases/latest"><b>Tải bản mới nhất</b></a> · <a href="#english">English</a></p>
 
 <p align="center">
-  <img src="images/bang.png" width="47%" alt="Bảng NetOrder hiện Wi-Fi đang dùng và Ethernet dự phòng">
-  &nbsp;
-  <img src="images/mang-khac.png" width="47%" alt="Đang kéo Ethernet xuống mục Mạng khác">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="images/bang.png">
+    <img src="images/mo-mang-khac.webp" width="412" alt="Bảng NetOrder dài ra khi bấm Mạng khác, rồi thu gọn lại">
+  </picture>
 </p>
 
 Khi máy có nhiều mạng cùng kết nối, macOS dùng mạng đứng cao nhất trong danh sách thứ tự dịch vụ. Bình thường bạn phải vào Cài đặt hệ thống để đổi danh sách đó. Với NetOrder, bạn bấm biểu tượng trên thanh menu rồi kéo thả.
@@ -19,7 +20,6 @@ Khi máy có nhiều mạng cùng kết nối, macOS dùng mạng đứng cao nh
 - Kéo thả để đổi thứ tự, hoặc bấm **Lên đầu** để đưa một mạng lên số 1. Nút này có thể ẩn trong menu bánh răng.
 - Chia mạng thành nhóm ưu tiên và **Mạng khác**. Kéo mạng ít dùng xuống Mạng khác để thu gọn và luôn xếp sau nhóm ưu tiên.
 - Hiện mạng đang dùng, mạng dự phòng và địa chỉ IP của từng mạng. Bấm vào địa chỉ để sao chép.
-- Dùng mạng nội bộ và Internet cùng lúc: chọn các dải địa chỉ luôn đi qua mạng nội bộ, còn lại đi qua mạng đứng đầu.
 - Báo mạng có tín hiệu nhưng chưa có địa chỉ IP, hoặc có IP nhưng không vào được Internet.
 - Chuyển sang mạng ưu tiên tiếp theo vào được Internet bằng phím tắt **⌃⌥⌘N**, dùng được trong mọi ứng dụng. Có thể đổi hoặc tắt trong menu bánh răng.
 - Đo tốc độ tải xuống, tải lên và độ trễ của mạng đang dùng. Mỗi lần đo có thể tốn hơn 100 MB.
@@ -29,6 +29,10 @@ Khi máy có nhiều mạng cùng kết nối, macOS dùng mạng đứng cao nh
 - Tự báo khi có bản mới và cập nhật bằng một nút bấm.
 - Giao diện tiếng Việt và tiếng Anh.
 - Bảy giao diện, đổi ở menu bánh răng → **Giao diện**: sáu giao diện Giáng sinh có hình động và **Cổ điển** đơn giản.
+
+<p align="center">
+  <img src="images/mang-khac.png" width="412" alt="Đang kéo Ethernet xuống mục Mạng khác">
+</p>
 
 ## Giao diện Giáng sinh
 
@@ -66,16 +70,6 @@ Từ v1.9, một số bản quan trọng có thể được đánh dấu bắt b
 
 Mỗi bản cập nhật đều được ký. NetOrder từ chối cài nếu chữ ký hoặc nội dung file không khớp. Từ v1.2.2 trở về trước chưa có tính năng này, nên cần cài bản mới bằng tay một lần.
 
-## Dùng mạng nội bộ và Internet cùng lúc
-
-Ví dụ dây mạng công ty chỉ vào được máy chủ nội bộ, còn Wi-Fi vào được Internet:
-
-1. Để Wi-Fi đứng đầu danh sách.
-2. Bấm bánh răng → **Địa chỉ nội bộ**, chọn mạng nội bộ.
-3. Nhập các dải địa chỉ, ví dụ `10.20.0.0/16`, rồi bấm **Lưu**.
-
-Chức năng này chỉ áp dụng cho địa chỉ IPv4, chưa tra được tên máy nội bộ. macOS tự lưu thiết lập nên nó vẫn còn khi khởi động lại hoặc gỡ ứng dụng. Muốn bỏ, xoá trống ô nhập rồi bấm **Lưu**.
-
 ## Câu hỏi thường gặp
 
 **Vì sao mạng đứng số 1 mà máy vẫn dùng mạng khác?**
@@ -92,13 +86,20 @@ Tài khoản có thể không có quyền quản trị. Hãy thử lại bằng 
 - Máy chủ đo tốc độ của Apple, chỉ khi bạn bấm **Đo tốc độ**. NetOrder dùng công cụ `networkQuality` có sẵn trong macOS.
 
 **Gỡ ứng dụng thế nào?**
-Bấm bánh răng, bỏ chọn **Tự mở khi bật máy**, chọn **Thoát NetOrder**, rồi kéo ứng dụng vào Thùng rác. Thứ tự mạng và các địa chỉ nội bộ đã đặt vẫn được giữ, nên hãy xoá địa chỉ nội bộ trước nếu không cần nữa.
+Bấm bánh răng, bỏ chọn **Tự mở khi bật máy**, chọn **Thoát NetOrder**, rồi kéo ứng dụng vào Thùng rác. Thứ tự mạng đã đặt vẫn được giữ.
+
+**Đã đặt Địa chỉ nội bộ ở v1.10 thì bỏ thế nào?**
+Chức năng này đã được gỡ từ v1.11, nhưng macOS vẫn giữ các địa chỉ đã đặt. Để bỏ hết, mở Terminal và chạy lệnh sau, thay `Ethernet` bằng tên mạng của bạn:
+
+```
+networksetup -setadditionalroutes "Ethernet"
+```
 
 ---
 
 ## English
 
-NetOrder lets you change your Mac's network service order from the menu bar. When several networks are connected, macOS uses the one highest in the list; drag a network, or click **Move to top**, to change which one that is. Drag networks you rarely use into **Other networks** to keep them below your priority ones. It also shows each network's IP address, warns when a network has no internet, switches to the next working priority network with **⌃⌥⌘N**, tests your connection speed, and turns individual networks on or off. You can also send chosen internal address ranges through one network while everything else uses another (gear menu → **Internal Addresses**). It comes with six animated Christmas themes and a plain Classic theme.
+NetOrder lets you change your Mac's network service order from the menu bar. When several networks are connected, macOS uses the one highest in the list; drag a network, or click **Move to top**, to change which one that is. Drag networks you rarely use into **Other networks** to keep them below your priority ones. It also shows each network's IP address, warns when a network has no internet, switches to the next working priority network with **⌃⌥⌘N**, tests your connection speed, and turns individual networks on or off. It comes with six animated Christmas themes and a plain Classic theme.
 
 Requires macOS 13 or later, on Apple silicon or Intel.
 
