@@ -28,28 +28,42 @@ Khi máy có nhiều mạng cùng kết nối, macOS dùng mạng đứng cao nh
 - Tự chạy khi bật máy. Có thể tắt trong menu bánh răng.
 - Tự báo khi có bản mới và cập nhật bằng một nút bấm.
 - Giao diện tiếng Việt và tiếng Anh.
-- Bảy giao diện, đổi ở menu bánh răng → **Giao diện**: sáu giao diện Giáng sinh có hình động và **Cổ điển** đơn giản.
+- Mười giao diện, đổi ở menu bánh răng → **Giao diện**: bảy giao diện lễ hội, hai giao diện Giáng sinh, đều có hình động, và **Cổ điển** đơn giản.
 
 <p align="center">
   <img src="images/mang-khac.png" width="412" alt="Đang kéo Ethernet xuống mục Mạng khác">
 </p>
 
-## Giao diện Giáng sinh
+## Giao diện lễ hội và Giáng sinh
+
+Hình chỉ chuyển động khi bảng đang mở. Ở bảy giao diện lễ hội, cảnh còn phản ứng khi bạn bật mạng hoặc bấm **Lên đầu**.
 
 <p align="center">
-  <img src="images/theme-banh-gung.png" width="47%" alt="Giao diện Tiệm bánh gừng">
+  <img src="images/theme-ha-long.png" width="47%" alt="Giao diện Hạ Long">
   &nbsp;
-  <img src="images/theme-lang-tuyet.png" width="47%" alt="Giao diện Làng tuyết ban mai">
+  <img src="images/theme-tet.png" width="47%" alt="Giao diện Tết">
 </p>
+
 <p align="center">
-  <img src="images/theme-chim-canh-cut.png" width="47%" alt="Giao diện Chim cánh cụt trượt băng">
+  <img src="images/theme-giao-thua.png" width="47%" alt="Giao diện Giao thừa">
+  &nbsp;
+  <img src="images/theme-trung-thu.png" width="47%" alt="Giao diện Trung Thu">
+</p>
+
+<p align="center">
+  <img src="images/theme-pho-hoi.png" width="47%" alt="Giao diện Phố Hội">
+  &nbsp;
+  <img src="images/theme-halloween.png" width="47%" alt="Giao diện Halloween">
+</p>
+
+<p align="center">
+  <img src="images/theme-valentine.png" width="47%" alt="Giao diện Valentine">
   &nbsp;
   <img src="images/theme-lo-suoi.png" width="47%" alt="Giao diện Lò sưởi đêm Noel">
 </p>
+
 <p align="center">
   <img src="images/theme-rung-thong.png" width="47%" alt="Giao diện Rừng thông đêm tuyết, mặc định">
-  &nbsp;
-  <img src="images/theme-ao-len.png" width="47%" alt="Giao diện Áo len đỏ">
 </p>
 
 ## Cài đặt
@@ -99,7 +113,7 @@ networksetup -setadditionalroutes "Ethernet"
 
 ## English
 
-NetOrder lets you change your Mac's network service order from the menu bar. When several networks are connected, macOS uses the one highest in the list; drag a network, or click **Move to top**, to change which one that is. Drag networks you rarely use into **Other networks** to keep them below your priority ones. It also shows each network's IP address, warns when a network has no internet, switches to the next working priority network with **⌃⌥⌘N**, tests your connection speed, and turns individual networks on or off. It comes with six animated Christmas themes and a plain Classic theme.
+NetOrder lets you change your Mac's network service order from the menu bar. When several networks are connected, macOS uses the one highest in the list; drag a network, or click **Move to top**, to change which one that is. Drag networks you rarely use into **Other networks** to keep them below your priority ones. It also shows each network's IP address, warns when a network has no internet, switches to the next working priority network with **⌃⌥⌘N**, tests your connection speed, and turns individual networks on or off. It comes with seven animated festive themes (Lunar New Year, New Year's Eve, Mid-Autumn, Hoi An, Halloween, Valentine and Ha Long Bay), two animated Christmas themes and a plain Classic theme.
 
 Requires macOS 13 or later, on Apple silicon or Intel.
 
